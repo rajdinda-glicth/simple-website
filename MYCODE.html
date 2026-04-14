@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for You!</title>
+    <style>
+        body {
+            background-color: #ffdae9; /* Soft Pink */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+            text-align: center;
+            max-width: 350px;
+            border: 4px solid #ff85b3;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* The floating effect for the card */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 { color: #ff4d94; margin-top: 10px; }
+        p { color: #555; font-size: 1.1rem; }
+
+        /* Animated Cartoon Style (CSS Hearts) */
+        .heart {
+            fill: #ff4d94;
+            display: block;
+            margin: 0 auto 20px;
+            width: 80px;
+            height: 80px;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        /* Bouncing Cartoon Face */
+        .cartoon-face {
+            width: 100px;
+            height: 100px;
+            background: #ffeb3b;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            position: relative;
+            border: 3px solid #fbc02d;
+            animation: bounce 2s infinite;
+        }
+
+        .eye {
+            width: 12px;
+            height: 12px;
+            background: #333;
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+        }
+        .eye.left { left: 25px; }
+        .eye.right { right: 25px; }
+        .smile {
+            width: 50px;
+            height: 25px;
+            border-bottom: 5px solid #333;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 20px;
+            left: 25px;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0) scale(1, 1); }
+            50% { transform: translateY(-30px) scale(0.9, 1.1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="cartoon-face">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="smile"></div>
+        </div>
+
+        <h1>Hey Mtko!</h1>
+        <p>You make every day a little brighter just by being you. Hope this puts a smile on your face! LOVE YOU YR !</p>
+        
+        <svg class="heart" viewBox="0 0 32 32">
+            <path d="M16 28.2l-1.8-1.6C7.8 20.7 4 17.2 4 12.8 4 9.2 6.8 6.4 10.4 6.4c2 0 3.9 1 5.6 2.5 1.7-1.5 3.6-2.5 5.6-2.5 3.6 0 6.4 2.8 6.4 6.4 0 4.4-3.8 7.9-10.2 13.8L16 28.2z"/>
+        </svg>
+    </div>
+
+</body>
+</html>
